@@ -7,34 +7,3 @@ main {
   flex-direction: column;
   gap: 32px;
 }
-.content-apresetation {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  h3 {
-    color: #263238;
-    font-size: 24px;
-  }
-  p {
-    color: #85878D;
-    font-size: 16px;
-    font-weight: 400;
-  }
-}
-
-.container-wallet {
-  h4 {
-    color: #667E87;
-    font-size: 16px;
-    font-weight: 500;
-    padding-bottom: 8px;
-  }
-}
-  .container-cards-wallet {
-    display: flex;
-    gap: 32px;
-    width: 100%;
-  }
-app-card-wallet {
-  width: 100%;
-}

@@ -1,1 +1,24 @@
-<p>home works!</p>
+<div class="content-apresetation">
+  <h3>Olá, Bruno 👋🏻</h3>
+  <p>Você no comando da sua vida financeira com a GranApp.</p>
+</div>
+<div class="container-wallet">
+  <h4>Carteira</h4>
+  <div class="container-cards-wallet">
+    <app-card-wallet
+      [iconCard]="'icons/icone-dinheiro.svg'"
+      [titleCard]="'Saldo Total'"
+      [priceCard]="'R$ 986,00'"
+    ></app-card-wallet>
+    <app-card-wallet
+      [iconCard]="'icons/icone-dinheiro-receita.svg'"
+      [titleCard]="'Receitas'"
+      [priceCard]="'R$ 2.980,00'"
+    ></app-card-wallet>
+    <app-card-wallet
+      [iconCard]="'icons/icone-dinheiro-despesa.svg'"
+      [titleCard]="'Despesas'"
+      [priceCard]="'R$ 1.994,00'"
+    ></app-card-wallet>
+  </div>
+</div>

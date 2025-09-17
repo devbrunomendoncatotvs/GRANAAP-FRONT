@@ -4,7 +4,7 @@ import { Image } from "primeng/image"
 
 @Component({
   selector: "app-card-wallet",
-  imports: [Avatar, Image],
+  imports: [Image],
   templateUrl: "./card-wallet.component.html",
   styleUrl: "./card-wallet.component.scss",
 })

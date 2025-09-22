@@ -1,22 +1,22 @@
-import { ComponentFixture, TestBed } from "@angular/core/testing"
+import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CardWalletComponent } from "./card-wallet.component"
+import { CardWalletComponent } from './card-wallet.component';
 
-describe("CardWalletComponent", () => {
-  let component: CardWalletComponent
-  let fixture: ComponentFixture<CardWalletComponent>
+describe('CardWalletComponent', () => {
+  let component: CardWalletComponent;
+  let fixture: ComponentFixture<CardWalletComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [CardWalletComponent],
-    }).compileComponents()
+    }).compileComponents();
 
-    fixture = TestBed.createComponent(CardWalletComponent)
-    component = fixture.componentInstance
-    fixture.detectChanges()
-  })
+    fixture = TestBed.createComponent(CardWalletComponent);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
 
-  it("should create", () => {
-    expect(component).toBeTruthy()
-  })
-})
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});

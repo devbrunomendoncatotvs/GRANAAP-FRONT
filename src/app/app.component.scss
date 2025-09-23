@@ -2,8 +2,11 @@ main {
   margin: 0 auto;
   max-width: 1800px;
   padding: 32px 16px;
+}
 
+app-home {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 32px;
 }

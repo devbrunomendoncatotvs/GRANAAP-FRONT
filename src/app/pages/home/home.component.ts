@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { CardWalletComponent } from './components/card-wallet/card-wallet.component';
+import { CardInfoComponent } from './components/card-info/card-info.component';
 
 @Component({
   selector: 'app-home',
-  imports: [CardWalletComponent],
+  imports: [CardInfoComponent],
   templateUrl: './home.component.html',
   styleUrl: './home.component.scss',
 })

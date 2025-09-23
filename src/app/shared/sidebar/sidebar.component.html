@@ -1,16 +1,30 @@
 <div class="sidebar">
-  <div class="sidebar-content">
-    <p-image src="icons/icone-granapp-pequeno.svg" alt="Logo GranApp" width="48"/>
-      <div class="line-divider"><p-divider /></div>
+  <div class="sidebar__content">
+    <p-image
+      src="icons/icone-granapp-pequeno.svg"
+      alt="Logo GranApp"
+      width="48"
+    />
+    <div class="sidebar__line-divider">
+      <p-divider />
+    </div>
 
-    <nav class="navigator">
-      <ul>
-        <li><p-button icon="pi pi-home" size="large" /> </li>
-        <li><p-button icon="pi pi-list" size="large" /></li>
-        <li><p-button icon="pi pi-chart-bar" size="large" /></li>
-        <li><p-button icon="pi pi-credit-card" size="large" /></li>
+    <nav class="sidebar__navigator">
+      <ul class="sidebar__list">
+        <li class="sidebar__list-item sidebar__list-item--first-item">
+          <p-button icon="pi pi-home" size="large" />
+        </li>
+        <li class="sidebar__list-item">
+          <p-button icon="pi pi-list" size="large" />
+        </li>
+        <li class="sidebar__list-item">
+          <p-button icon="pi pi-chart-bar" size="large" />
+        </li>
+        <li class="sidebar__list-item">
+          <p-button icon="pi pi-credit-card" size="large" />
+        </li>
       </ul>
     </nav>
-    <p-avatar image="images/perfil-usuario.png"  size="large" shape="circle" />
+    <p-avatar image="images/perfil-usuario.png" size="large" shape="circle" />
   </div>
 </div>

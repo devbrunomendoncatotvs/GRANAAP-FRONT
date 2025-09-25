@@ -1,6 +1,6 @@
 .content-card {
   background-color: var(--color-white);
-  box-shadow: var(--color-shadow);
+  box-shadow: var(--color-shadow-10);
   border-radius: 16px;
   padding: 24px;
 
@@ -32,5 +32,13 @@
   &__icon {
     color: var(--color-blue-400);
     font-size: 1.5rem;
+    transform: translateX(-10px);
+    transition: all 0.3s ease-in-out;
+  }
+
+  &:hover {
+    .content-card__icon {
+      transform: translateX(0);
+    }
   }
 }

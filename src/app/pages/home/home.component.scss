@@ -1,3 +1,10 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+}
+
 .content-apresetation {
   display: flex;
   flex-direction: column;
@@ -33,4 +40,12 @@
 }
 app-card-info {
   width: 100%;
+}
+
+app-home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+  background-color: red;
 }

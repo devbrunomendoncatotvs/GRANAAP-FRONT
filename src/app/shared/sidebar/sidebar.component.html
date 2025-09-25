@@ -11,16 +11,35 @@
 
     <nav class="sidebar__navigator">
       <ul class="sidebar__list">
-        <li class="sidebar__list-item sidebar__list-item--first-item">
+        <li
+          routerLink="/"
+          class="sidebar__list-item"
+          [class.active]="routerActive === '/'"
+        >
           <p-button icon="pi pi-home" size="large" />
         </li>
-        <li class="sidebar__list-item">
+
+        <li
+          routerLink="/listagem"
+          class="sidebar__list-item"
+          [class.active]="routerActive === '/listagem'"
+        >
           <p-button icon="pi pi-list" size="large" />
         </li>
-        <li class="sidebar__list-item">
+
+        <li
+          routerLink="/dashboard"
+          class="sidebar__list-item"
+          [class.active]="routerActive === '/dashboard'"
+        >
           <p-button icon="pi pi-chart-bar" size="large" />
         </li>
-        <li class="sidebar__list-item">
+
+        <li
+          routerLink="/gerenciar-cartoes"
+          class="sidebar__list-item"
+          [class.active]="routerActive === '/gerenciar-cartoes'"
+        >
           <p-button icon="pi pi-credit-card" size="large" />
         </li>
       </ul>

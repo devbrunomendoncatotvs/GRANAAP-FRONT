@@ -11,7 +11,7 @@
     padding: 16px 8px;
     border-radius: 16px;
     background-color: var(color-white);
-    box-shadow: var(--color-shadow);
+    box-shadow: var(--color-shadow-20);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -39,12 +39,12 @@
       //color
       --p-button-primary-color: var(--color-blue-600);
       --p-button-primary-hover-color: var(--color-blue-600);
-      --p-button-primary-active-color: var(--color-white);
+      --p-button-primary-active-color: var(--color-blue-600);
 
       //background
       --p-button-primary-background: none;
       --p-button-primary-hover-background: var(--color-gray-200);
-      --p-button-primary-active-background: var(--color-blue-600);
+      --p-button-primary-active-background: var(--color-gray-200);
 
       //border
       --p-button-primary-border-color: none;
@@ -65,7 +65,7 @@
     list-style: none;
   }
 
-  &__list-item--first-item {
+  &__list-item.active {
     p-button {
       --p-button-primary-color: var(--color-white);
       --p-button-primary-hover-color: var(--color-white);

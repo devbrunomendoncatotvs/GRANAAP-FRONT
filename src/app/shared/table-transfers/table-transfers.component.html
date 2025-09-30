@@ -1,0 +1,94 @@
+<div class="container-table-transfers">
+  <div class="container-table-transfers__options">
+    <div class="container-table-transfers__options__filter">
+      <input pInputText placeholder="Filtrar transferência..." />
+      <p-button icon="pi pi-search" />
+    </div>
+
+    <p-select
+      [options]="periods"
+      optionLabel="name"
+      placeholder="Selecione o periodo"
+    />
+  </div>
+
+  <p-table [value]="transfers">
+    <ng-template #header>
+      <tr class="container-table-transfers__row">
+        <th class="container-table-transfers__t-title">Título</th>
+        <th class="container-table-transfers__t-type">Tipo</th>
+        <th class="container-table-transfers__t-category">Categoria</th>
+        <th class="container-table-transfers__t-method">Método</th>
+        <th class="container-table-transfers__t-value">Valor</th>
+        <th class="container-table-transfers__t-data">Data</th>
+        <th class="container-table-transfers__t-status">Status</th>
+        <th class="container-table-transfers__t-icons"></th>
+      </tr>
+    </ng-template>
+    <ng-template #body let-transfer>
+      <tr>
+        <td>
+          {{ transfer.title }}
+        </td>
+
+        <td>
+          <div
+            class="tag"
+            [ngClass]="{
+              revenue: transfer.type === 'Receita',
+              expense: transfer.type === 'Despesa',
+            }"
+          >
+            <span></span>
+            {{ transfer.type }}
+          </div>
+        </td>
+
+        <td>
+          {{ transfer.category }}
+        </td>
+
+        <td>
+          {{ transfer.method }}
+        </td>
+
+        <td>
+          {{ `R$ ${transfer.value}` }}
+        </td>
+
+        <td>
+          {{ transfer.data }}
+        </td>
+
+        <td>
+          {{ transfer.status }}
+        </td>
+
+        <td>
+          <div>
+            <button
+              class="icon edit"
+              pButton
+              pRipple
+              type="button"
+              icon="pi pi-pencil"
+              text
+              severity="secondary"
+            ></button>
+            <button
+              class="icon trash"
+              pButton
+              pRipple
+              type="button"
+              icon="pi pi-trash"
+              text
+              severity="secondary"
+            ></button>
+          </div>
+        </td>
+      </tr>
+    </ng-template>
+  </p-table>
+
+  <p-button label="Carregar mais" class="btl-load-more-transfers" />
+</div>

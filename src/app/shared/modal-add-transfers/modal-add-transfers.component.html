@@ -1,0 +1,33 @@
+<div class="container-add-transfers">
+  <p-button
+    pTooltip="Criar transferência"
+    size="large"
+    [rounded]="true"
+    (click)="showDialog()"
+    class="container-add-transfers__open-dialog"
+    icon="pi pi-plus"
+  />
+  <p-dialog
+    header="Escolha o tipo de transação que deseja fazer!"
+    [draggable]="false"
+    [modal]="true"
+    [(visible)]="visible"
+    class="container-add-transfers__modal"
+  >
+    <span class="container-add-transfers__description"
+      >Uma transferência pode ser do tipo receita ou despesa.</span
+    >
+    <div class="container-add-transfers__buttons">
+      <p-button
+        class="container-add-transfers__buttons__revenue"
+        label="Criar receita"
+        icon="pi pi-dollar"
+      />
+      <p-button
+        class="container-add-transfers__buttons__expense"
+        label="Criar despesa"
+        icon="pi pi-dollar"
+      />
+    </div>
+  </p-dialog>
+</div>

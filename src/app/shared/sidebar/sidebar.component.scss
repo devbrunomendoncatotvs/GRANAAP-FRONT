@@ -43,8 +43,8 @@
 
       //background
       --p-button-primary-background: none;
-      --p-button-primary-hover-background: var(--color-gray-200);
-      --p-button-primary-active-background: var(--color-gray-200);
+      --p-button-primary-hover-background: var(--color-blue-100);
+      --p-button-primary-active-background: var(--color-blue-200);
 
       //border
       --p-button-primary-border-color: none;
@@ -69,9 +69,15 @@
     p-button {
       --p-button-primary-color: var(--color-white);
       --p-button-primary-hover-color: var(--color-white);
+      --p-button-primary-active-color: var(--color-white);
 
       --p-button-primary-background: var(--color-blue-600);
       --p-button-primary-hover-background: var(--color-blue-600);
+      --p-button-primary-active-background: var(--color-blue-400);
     }
   }
+}
+
+.p-tooltip {
+  --p-tooltip-background: var(--color-blue-300);
 }

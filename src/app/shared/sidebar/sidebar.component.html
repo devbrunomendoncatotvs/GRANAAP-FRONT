@@ -15,6 +15,7 @@
           routerLink="/"
           class="sidebar__list-item"
           [class.active]="routerActive === '/'"
+          pTooltip="Ínicio"
         >
           <p-button icon="pi pi-home" size="large" />
         </li>
@@ -23,6 +24,7 @@
           routerLink="/listagem"
           class="sidebar__list-item"
           [class.active]="routerActive === '/listagem'"
+          pTooltip="Listagem"
         >
           <p-button icon="pi pi-list" size="large" />
         </li>
@@ -31,6 +33,7 @@
           routerLink="/dashboard"
           class="sidebar__list-item"
           [class.active]="routerActive === '/dashboard'"
+          pTooltip="dashboard"
         >
           <p-button icon="pi pi-chart-bar" size="large" />
         </li>
@@ -39,6 +42,7 @@
           routerLink="/gerenciar-cartoes"
           class="sidebar__list-item"
           [class.active]="routerActive === '/gerenciar-cartoes'"
+          pTooltip="Gerenciar-cartoes"
         >
           <p-button icon="pi pi-credit-card" size="large" />
         </li>

@@ -1,0 +1,91 @@
+.container-add-transfers {
+  .p-dialog {
+    --p-dialog-color: var(--color-blue-600);
+    --p-dialog-background: var(--color-white);
+  }
+
+  .p-dialog-close-button {
+    --p-button-text-secondary-color: var(--color-blue-400);
+
+    --p-button-text-secondary-hover-background: var(--color-gray-100);
+    --p-button-text-secondary-active-background: var(--color-gray-200);
+  }
+
+  .p-dialog-title {
+    padding-right: 16px;
+  }
+
+  &__open-dialog {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    z-index: 99;
+
+    --p-button-primary-color: var(--color-white);
+    --p-button-primary-hover-color: var(--color-white);
+    --p-button-primary-active-color: var(--color-white);
+
+    --p-button-primary-background: var(--color-blue-600);
+    --p-button-primary-hover-background: var(--color-blue-400);
+    --p-button-primary-active-background: var(--color-blue-300);
+
+    --p-button-primary-border-color: none;
+    --p-button-primary-hover-border-color: none;
+    --p-button-primary-active-border-color: none;
+
+    --p-button-primary-focus-ring-color: none;
+    --p-button-primary-focus-ring-shadow: none;
+
+    --p-button-lg-padding-x: 16px;
+    --p-button-lg-padding-y: 16px;
+  }
+
+  &__description {
+    color: var(--color-blue-400);
+  }
+
+  &__buttons {
+    display: flex;
+    flex-direction: column !important;
+    gap: 8px;
+
+    width: 100%;
+    margin-top: 16px;
+
+    .p-button {
+      width: 100%;
+    }
+
+    &__revenue {
+      --p-button-primary-color: var(--color-green-600);
+      --p-button-primary-hover-color: var(--color-green-600);
+      --p-button-primary-active-color: var(--color-green-600);
+
+      --p-button-primary-background: var(--color-green-100);
+      --p-button-primary-hover-background: var(--color-green-100);
+      --p-button-primary-active-background: var(--color-green-100);
+
+      --p-button-primary-border-color: none;
+      --p-button-primary-hover-border-color: none;
+      --p-button-primary-active-border-color: none;
+    }
+
+    &__expense {
+      --p-button-primary-color: var(--color-red-500);
+      --p-button-primary-hover-color: var(--color-red-500);
+      --p-button-primary-active-color: var(--color-red-500);
+
+      --p-button-primary-background: var(--color-red-100);
+      --p-button-primary-hover-background: var(--color-red-100);
+      --p-button-primary-active-background: var(--color-red-100);
+
+      --p-button-primary-border-color: none;
+      --p-button-primary-hover-border-color: none;
+      --p-button-primary-active-border-color: none;
+    }
+  }
+}
+
+.p-tooltip {
+  --p-tooltip-background: var(--color-blue-300);
+}

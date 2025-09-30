@@ -5,10 +5,11 @@ import { Image } from 'primeng/image';
 import { Divider } from 'primeng/divider';
 import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { filter } from 'rxjs';
+import { Tooltip } from 'primeng/tooltip';
 
 @Component({
   selector: 'app-sidebar',
-  imports: [RouterLink, ButtonModule, AvatarModule, Image, Divider],
+  imports: [RouterLink, ButtonModule, AvatarModule, Image, Divider, Tooltip],
   standalone: true,
   templateUrl: './sidebar.component.html',
   styleUrl: './sidebar.component.scss',

@@ -3,7 +3,7 @@
     pTooltip="Criar transferência"
     size="large"
     [rounded]="true"
-    (click)="showDialog()"
+    (click)="showDialogTransfers()"
     class="container-add-transfers__open-dialog"
     icon="pi pi-plus"
   />
@@ -11,7 +11,7 @@
     header="Escolha o tipo de transação que deseja fazer!"
     [draggable]="false"
     [modal]="true"
-    [(visible)]="visible"
+    [(visible)]="visibleDialogTransfers"
     class="container-add-transfers__modal"
   >
     <span class="container-add-transfers__description"
@@ -22,6 +22,7 @@
         class="container-add-transfers__buttons__revenue"
         label="Criar receita"
         icon="pi pi-dollar"
+        (onClick)="openRevenueForm()"
       />
       <p-button
         class="container-add-transfers__buttons__expense"
@@ -30,4 +31,9 @@
       />
     </div>
   </p-dialog>
+  <app-modal-add-revenue
+    [visibleDialogRevenue]="isRevenueDialogVisible"
+    (visibleDialogRevenueChange)="closeRevenueForm()"
+  >
+  </app-modal-add-revenue>
 </div>

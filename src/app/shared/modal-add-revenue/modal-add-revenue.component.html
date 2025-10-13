@@ -1,0 +1,75 @@
+<div class="container-dialog-revenue">
+  <p-toast />
+  <p-dialog
+    [(visible)]="visibleDialogRevenue"
+    (onHide)="
+      visibleDialogRevenue = false && visibleDialogRevenueChange.emit(false)
+    "
+    header="Adicione uma receita inserindo as informações abaixo"
+    [draggable]="false"
+  >
+    <form class="container-form-revenue">
+      <div class="container-form-revenue__title">
+        <label for="title">Título</label>
+        <input
+          pInputText
+          id="title"
+          name="title"
+          placeholder="Insira o título"
+          type="text"
+          required="true"
+        />
+      </div>
+      <div class="container-form-revenue__category">
+        <label for="Categoria">Categoria</label>
+        <p-select
+          name="category"
+          required="true"
+          [options]="categoriesRevenue"
+          [(ngModel)]="selectedCategorieRevenue"
+          optionLabel="category"
+          placeholder="Selecione uma categoria"
+        />
+      </div>
+      <div class="container-form-revenue__value">
+        <label for="valor">Valor</label>
+        <p-inputnumber
+          name="value"
+          required="true"
+          mode="currency"
+          currency="BRL"
+          locale="pt-BR"
+          inputId="value"
+          placeholder="Insira o valor"
+        />
+      </div>
+      <div class="container-form-revenue__data">
+        <label for="data">Data</label>
+        <p-datepicker
+          name="data"
+          required="true"
+          [(ngModel)]="date"
+          placeholder="Selecione o dia"
+          inputId="icondisplay"
+        />
+      </div>
+      <div class="container-form-revenue__buttons">
+        <p-button
+          class="container-form-revenue__buttons__cancel"
+          label="Cancelar"
+          (click)="closeDialog()"
+          [text]="true"
+        />
+        <p-button
+          class="container-form-revenue__buttons__add"
+          label="Adicionar"
+          (click)="closeDialog()"
+          (click)="showSuccess()"
+          [disabled]="true"
+          severity="success"
+          [text]="true"
+        />
+      </div>
+    </form>
+  </p-dialog>
+</div>

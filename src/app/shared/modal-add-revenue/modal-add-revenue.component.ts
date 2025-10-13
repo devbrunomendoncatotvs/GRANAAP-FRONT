@@ -62,8 +62,8 @@ export class ModalAddRevenueComponent implements OnInit {
   showSuccess() {
     this.messageService.add({
       severity: 'success',
-      summary: 'Sucesso',
-      detail: 'Receita adicionada com sucesso!',
+      summary: 'Receita criada!',
+      detail: 'A receita foi criada com sucesso.',
     });
   }
 }

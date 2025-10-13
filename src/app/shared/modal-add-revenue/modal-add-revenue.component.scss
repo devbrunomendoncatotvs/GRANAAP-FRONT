@@ -1,4 +1,12 @@
 .container-dialog-revenue {
+  .p-toast {
+    .p-toast-message-success {
+      --p-toast-success-color: var(--color-green-600);
+      --p-toast-success-background: var(--color-white);
+      --p-toast-success-detail-color: var(--color-gray-400);
+    }
+  }
+
   .p-dialog {
     --p-dialog-color: var(--color-blue-600);
     --p-dialog-background: var(--color-white);
@@ -150,10 +158,11 @@
 
         &__add {
           .p-button-text {
-            --p-button-text-primary-color: var(--color-blue-600);
             background: var(--color-green-400);
-            --p-button-text-primary-hover-background: var(--color-green-300);
-            --p-button-text-primary-active-background: var(--color-green-400);
+
+            --p-button-text-success-color: var(--color-blue-600);
+            --p-button-text-success-hover-background: var(--color-green-300);
+            --p-button-text-success-active-background: var(--color-green-400);
           }
 
           width: 100%;

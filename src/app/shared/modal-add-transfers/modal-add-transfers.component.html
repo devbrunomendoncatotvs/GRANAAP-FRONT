@@ -28,6 +28,7 @@
         class="container-add-transfers__buttons__expense"
         label="Criar despesa"
         icon="pi pi-dollar"
+        (onClick)="openExpenseForm()"
       />
     </div>
   </p-dialog>
@@ -36,4 +37,9 @@
     (visibleDialogRevenueChange)="closeRevenueForm()"
   >
   </app-modal-add-revenue>
+  <app-modal-add-expense
+    [visibleDialogExpense]="isExpenseDialogVisible"
+    (visibleDialogExpenseChange)="closeExpenseForm()"
+  >
+  </app-modal-add-expense>
 </div>

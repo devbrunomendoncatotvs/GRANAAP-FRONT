@@ -1,0 +1,99 @@
+<div class="container-dialog-expense">
+  <p-toast />
+  <p-dialog
+    [(visible)]="visibleDialogExpense"
+    (onHide)="
+      visibleDialogExpense = false && visibleDialogExpenseChange.emit(false)
+    "
+    header="Adicione uma despesa inserindo as informações abaixo"
+    [draggable]="false"
+  >
+    <form class="container-form-expense">
+      <div class="container-form-expense__title">
+        <label for="title">Título</label>
+        <input
+          pInputText
+          id="title"
+          name="title"
+          placeholder="Insira o título"
+          type="text"
+          required="true"
+        />
+      </div>
+      <div class="container-form-expense__modality">
+        <label for="Categoria">Modalidade</label>
+        <p-select
+          name="modality"
+          required="true"
+          [options]="modalityExpense"
+          [(ngModel)]="selectedModalityExpense"
+          optionLabel="name"
+          placeholder="Selecione uma modalidade"
+          (onChange)="onModalityChange()"
+        />
+      </div>
+      <div class="container-form-expense__category">
+        <label for="Categoria">Categoria</label>
+        <p-select
+          name="category"
+          required="true"
+          [options]="availableCategories"
+          [(ngModel)]="selectedCategory"
+          optionLabel="name"
+          placeholder="Selecione uma categoria"
+          [disabled]="!selectedModalityExpense"
+        />
+      </div>
+      <div class="container-form-expense__category">
+        <label for="Categoria">Método de pagamento</label>
+        <p-select
+          name="paymentMethod"
+          required="true"
+          [options]="paymentsMethods"
+          [(ngModel)]="selectedPaymentsMethods"
+          optionLabel="name"
+          placeholder="Selecione um método de pagamento"
+        />
+      </div>
+      <div class="container-form-expense__value">
+        <label for="valor">Valor</label>
+        <p-inputnumber
+          name="value"
+          required="true"
+          mode="currency"
+          currency="BRL"
+          locale="pt-BR"
+          inputId="value"
+          placeholder="Insira o valor"
+        />
+      </div>
+      <div class="container-form-expense__data">
+        <label for="data">Data</label>
+        <p-datepicker
+          name="data"
+          required="true"
+          [(ngModel)]="date"
+          placeholder="Selecione o dia"
+          inputId="icondisplay"
+        />
+      </div>
+      <div class="container-form-expense__buttons">
+        <p-button
+          class="container-form-expense__buttons__cancel"
+          label="Cancelar"
+          (click)="closeDialog()"
+          [text]="true"
+        />
+        <p-button
+          class="container-form-expense__buttons__add"
+          label="Adicionar"
+          (click)="closeDialog()"
+          (click)="showSuccess()"
+          [disabled]="true"
+          severity="success"
+          [text]="true"
+        />
+      </div>
+    </form>
+  </p-dialog>
+</div>

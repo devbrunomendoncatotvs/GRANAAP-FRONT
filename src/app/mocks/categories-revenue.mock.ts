@@ -1,6 +1,6 @@
 import { ICategoriesRevenue } from '../interfaces/categories-revenue.interface';
 
-export const categoriesRevenue: ICategoriesRevenue[] = [
+export const mockCategoriesRevenue: ICategoriesRevenue[] = [
   { name: 'Salário' },
   { name: 'Freelance/Serviços' },
   { name: 'Renda de Aluguel' },

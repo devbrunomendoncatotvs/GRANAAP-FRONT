@@ -1,0 +1,180 @@
+.container-dialog-expense {
+  .p-toast {
+    .p-toast-message-success {
+      --p-toast-success-color: var(--color-red-500);
+      --p-toast-success-background: var(--color-white);
+      --p-toast-success-detail-color: var(--color-gray-400);
+      --p-toast-success-border-color: transparent;
+      --p-toast-success-shadow: var(--color-shadow-10);
+    }
+  }
+
+  .p-dialog {
+    --p-dialog-color: var(--color-blue-600);
+    --p-dialog-background: var(--color-white);
+    --p-dialog-border-color: none;
+
+    .p-dialog-header {
+      .p-dialog-title {
+        padding-right: 16px;
+        --p-dialog-title-font-size: 20px;
+      }
+
+      .p-dialog-close-button {
+        display: none;
+      }
+    }
+
+    .p-dialog-content {
+      overflow-y: visible;
+    }
+
+    .container-form-expense {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      &__title,
+      &__category,
+      &__modality,
+      &__value,
+      &__data {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .p-inputtext {
+        --p-inputtext-color: var(--color-blue-600);
+        --p-inputtext-background: var(--color-gray-100);
+
+        --p-inputtext-border-color: var(--color-gray-200);
+        --p-inputtext-active-border-color: var(--color-gray-200);
+        --p-inputtext-hover-border-color: var(--color-gray-200);
+        --p-inputtext-focus-border-color: var(--color-gray-200);
+      }
+
+      .p-select {
+        --p-select-color: var(--color-blue-600);
+        --p-select-background: var(--color-gray-100);
+
+        --p-select-border-color: none;
+        --p-select-focus-border-color: none;
+
+        --p-select-overlay-background: var(--color-gray-100);
+        --p-select-overlay-border-color: none;
+
+        --p-select-option-color: var(--color-blue-600);
+
+        --p-select-option-focus-color: var(--color-blue-600);
+        --p-select-option-focus-background: var(--color-gray-200);
+
+        --p-select-option-selected-background: var(--color-blue-600);
+        --p-select-option-selected-focus-background: var(--color-blue-600);
+
+        --p-select-disabled-background: var(--color-gray-200);
+        --p-select-invalid-placeholder-color: var(--color-blue-400);
+
+        .p-select-list-container::-webkit-scrollbar {
+          width: 8px;
+          height: 100%;
+        }
+
+        .p-select-list-container::-webkit-scrollbar-track {
+          background: var(--color-gray-100);
+          border-radius: 5px;
+        }
+
+        .p-select-list-container::-webkit-scrollbar-thumb {
+          background: var(--color-gray-300);
+          border-radius: 5px;
+        }
+      }
+
+      .p-datepicker {
+        .p-datepicker-panel {
+          --p-datepicker-panel-color: var(--color-blue-600);
+          --p-datepicker-panel-background: var(--color-white);
+          --p-datepicker-panel-border-color: var(--color-gray-300);
+
+          .p-datepicker-header {
+            --p-datepicker-header-background: var(--color-blue-600);
+
+            .p-datepicker-prev-button,
+            .p-datepicker-next-button {
+              --p-button-text-primary-color: var(--color-white);
+            }
+
+            .p-datepicker-select-month {
+              --p-datepicker-select-month-hover-background: var(
+                --color-blue-400
+              );
+            }
+
+            .p-datepicker-select-year {
+              --p-datepicker-select-year-hover-background: var(
+                --color-blue-400
+              );
+            }
+          }
+
+          .p-datepicker-day {
+            --p-datepicker-today-color: var(--color-white);
+            --p-datepicker-today-background: var(--color-blue-600);
+
+            --p-datepicker-date-color: var(--color-blue-600);
+            --p-datepicker-date-hover-background: var(--color-blue-400);
+
+            --p-datepicker-date-selected-color: var(--color-white);
+            --p-datepicker-date-selected-background: var(--color-blue-600);
+          }
+
+          .p-datepicker-month {
+            --p-datepicker-date-color: var(--color-blue-600);
+            --p-datepicker-date-hover-background: var(--color-blue-400);
+          }
+
+          .p-datepicker-year {
+            --p-datepicker-date-color: var(--color-blue-600);
+            --p-datepicker-date-hover-background: var(--color-blue-400);
+          }
+        }
+      }
+
+      &__buttons {
+        display: flex;
+        flex-direction: row !important;
+        gap: 12px;
+        width: 100%;
+
+        .p-button {
+          width: 100%;
+        }
+
+        &__cancel {
+          .p-button-text {
+            background: var(--color-blue-600);
+
+            --p-button-text-primary-color: var(--color-white);
+            --p-button-text-primary-hover-background: var(--color-blue-400);
+            --p-button-text-primary-active-background: var(--color-blue-600);
+          }
+
+          width: 100%;
+        }
+
+        &__add {
+          .p-button-text {
+            background: var(--color-green-400);
+
+            --p-button-text-success-color: var(--color-blue-600);
+            --p-button-text-success-hover-background: var(--color-green-300);
+            --p-button-text-success-active-background: var(--color-green-400);
+          }
+
+          width: 100%;
+        }
+      }
+    }
+  }
+}

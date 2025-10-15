@@ -11,7 +11,7 @@ import { FormsModule } from '@angular/forms';
 import { Button } from 'primeng/button';
 import { Select } from 'primeng/select';
 import { ICategoriesRevenue } from '../../interfaces/categories-revenue.interface';
-import { categoriesRevenue } from '../../mocks/categories-revenue.mock';
+import { mockCategoriesRevenue } from '../../mocks/categories-revenue.mock';
 import { InputText } from 'primeng/inputtext';
 import { DatePicker } from 'primeng/datepicker';
 import { InputNumber } from 'primeng/inputnumber';
@@ -42,7 +42,7 @@ export class ModalAddRevenueComponent implements OnInit {
   @Input() visibleDialogRevenue: boolean = true;
   @Output() visibleDialogRevenueChange = new EventEmitter<boolean>();
 
-  public categoriesRevenue: ICategoriesRevenue[] = categoriesRevenue;
+  public categoriesRevenue: ICategoriesRevenue[] = mockCategoriesRevenue;
   public selectedCategorieRevenue: ICategoriesRevenue | undefined;
 
   public date: Date | undefined;

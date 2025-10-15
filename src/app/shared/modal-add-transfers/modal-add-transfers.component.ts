@@ -4,6 +4,7 @@ import { Button, ButtonModule } from 'primeng/button';
 import { InputTextModule } from 'primeng/inputtext';
 import { Tooltip } from 'primeng/tooltip';
 import { ModalAddRevenueComponent } from '../modal-add-revenue/modal-add-revenue.component';
+import { ModalAddExpenseComponent } from '../modal-add-expense/modal-add-expense.component';
 
 @Component({
   selector: 'app-modal-add-transfers',
@@ -14,6 +15,7 @@ import { ModalAddRevenueComponent } from '../modal-add-revenue/modal-add-revenue
     ButtonModule,
     Tooltip,
     ModalAddRevenueComponent,
+    ModalAddExpenseComponent,
   ],
   templateUrl: './modal-add-transfers.component.html',
   styleUrl: './modal-add-transfers.component.scss',
@@ -21,6 +23,7 @@ import { ModalAddRevenueComponent } from '../modal-add-revenue/modal-add-revenue
 })
 export class ModalAddTransfersComponent {
   isRevenueDialogVisible: boolean = false;
+  isExpenseDialogVisible: boolean = false;
   visibleDialogTransfers: boolean = false;
 
   showDialogTransfers() {
@@ -31,8 +34,17 @@ export class ModalAddTransfersComponent {
     this.isRevenueDialogVisible = true;
   }
 
+  openExpenseForm() {
+    this.isExpenseDialogVisible = true;
+  }
+
   closeRevenueForm() {
     this.isRevenueDialogVisible = false;
+    this.visibleDialogTransfers = false;
+  }
+
+  closeExpenseForm() {
+    this.isExpenseDialogVisible = false;
     this.visibleDialogTransfers = false;
   }
 

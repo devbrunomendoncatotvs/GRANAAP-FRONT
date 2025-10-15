@@ -1,6 +1,6 @@
 import { IModalityExpense } from '../interfaces/categories-expense.interface';
 
-export const modalitysExpense: IModalityExpense[] = [
+export const mockModalitysExpense: IModalityExpense[] = [
   {
     name: 'Moradia e Contas Fixas',
     options: [

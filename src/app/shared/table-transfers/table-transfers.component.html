@@ -12,6 +12,9 @@
     />
   </div>
 
+  <p-toast />
+  <p-confirmdialog [draggable]="false" />
+
   <p-table [value]="transfers">
     <ng-template #header>
       <tr class="container-table-transfers__row">
@@ -65,25 +68,15 @@
         </td>
 
         <td>
-          <div>
-            <button
-              class="icon edit"
-              pButton
-              pRipple
-              type="button"
-              icon="pi pi-pencil"
-              text
-              severity="secondary"
-            ></button>
-            <button
+          <div class="button-container">
+            <p-button class="icon edit" icon="pi pi-pencil"></p-button>
+
+            <p-button
               class="icon trash"
-              pButton
-              pRipple
-              type="button"
               icon="pi pi-trash"
-              text
-              severity="secondary"
-            ></button>
+              (click)="confirmDeletTransfer()"
+            >
+            </p-button>
           </div>
         </td>
       </tr>

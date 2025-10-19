@@ -142,15 +142,31 @@
   }
 
   .edit {
-    --p-button-text-secondary-color: var(--color-blue-300);
-    --p-button-text-secondary-hover-background: var(--color-gray-100);
-    --p-button-text-secondary-active-background: var(--color-gray-200);
+    --p-button-primary-color: var(--color-blue-600);
+    --p-button-primary-hover-color: var(--color-blue-600);
+    --p-button-primary-active-color: var(--color-blue-600);
+
+    --p-button-primary-background: var(--color-white);
+    --p-button-primary-hover-background: var(--color-blue-100);
+    --p-button-primary-active-background: var(--color-blue-200);
+
+    --p-button-primary-border-color: none;
+    --p-button-primary-hover-border-color: none;
+    --p-button-primary-active-border-color: none;
   }
 
   .trash {
-    --p-button-text-secondary-color: var(--color-red-400);
-    --p-button-text-secondary-hover-background: var(--color-gray-100);
-    --p-button-text-secondary-active-background: var(--color-gray-200);
+    --p-button-primary-color: var(--color-red-500);
+    --p-button-primary-hover-color: var(--color-red-500);
+    --p-button-primary-active-color: var(--color-red-500);
+
+    --p-button-primary-background: var(--color-white);
+    --p-button-primary-hover-background: var(--color-red-100);
+    --p-button-primary-active-background: var(--color-red-200);
+
+    --p-button-primary-border-color: none;
+    --p-button-primary-hover-border-color: none;
+    --p-button-primary-active-border-color: none;
   }
 
   .btl-load-more-transfers {
@@ -233,6 +249,58 @@
     .p-datatable::-webkit-scrollbar-thumb {
       background: var(--color-gray-300);
       border-radius: 5px;
+    }
+  }
+}
+
+.p-dialog {
+  --p-dialog-color: var(--color-blue-600);
+  --p-dialog-background: var(--color-white);
+  --p-dialog-border-color: none;
+
+  .p-dialog-close-button {
+    --p-button-text-secondary-color: var(--color-blue-400);
+
+    --p-button-text-secondary-hover-background: var(--color-gray-100);
+    --p-button-text-secondary-active-background: var(--color-gray-200);
+  }
+
+  .p-dialog-header {
+    .p-dialog-title {
+      padding-right: 16px;
+      --p-dialog-title-font-size: 20px;
+    }
+  }
+
+  .p-button {
+    --p-button-primary-color: var(--color-white);
+    --p-button-primary-hover-color: var(--color-white);
+    --p-button-primary-active-color: var(--color-white);
+
+    --p-button-primary-border-color: none;
+    --p-button-primary-hover-border-color: none;
+    --p-button-primary-active-border-color: none;
+  }
+
+  .p-ripple.p-button.p-component.p-confirmdialog-reject-button {
+    --p-button-primary-background: var(--color-blue-600);
+    --p-button-primary-hover-background: var(--color-blue-400);
+    --p-button-primary-active-background: var(--color-blue-600);
+  }
+
+  .p-ripple.p-button.p-component.p-confirmdialog-accept-button {
+    --p-button-primary-background: var(--color-red-500);
+    --p-button-primary-hover-background: var(--color-red-400);
+    --p-button-primary-active-background: var(--color-red-500);
+  }
+
+  .p-toast {
+    .p-toast-message-success {
+      --p-toast-success-color: var(--color-red-500);
+      --p-toast-success-background: var(--color-white);
+      --p-toast-success-detail-color: var(--color-gray-400);
+      --p-toast-success-border-color: transparent;
+      --p-toast-success-shadow: var(--color-shadow-10);
     }
   }
 }

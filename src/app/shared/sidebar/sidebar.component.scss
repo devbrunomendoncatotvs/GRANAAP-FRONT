@@ -6,6 +6,10 @@
   left: 0;
   padding: 32px 20px;
 
+  @media (max-width: 768px) {
+    display: none;
+  }
+
   &__content {
     height: 100%;
     padding: 16px 8px;
